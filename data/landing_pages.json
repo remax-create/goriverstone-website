@@ -843,6 +843,20 @@
         "Full unfinished basement"
        ],
        "text": "One-level living with a vaulted family room, a flex room and an optional second floor."
+      },
+      {
+       "href": "/plans/sherman-oaks.html",
+       "img": "/images/plans/sherman-oaks/sherman-oaks-card.jpg",
+       "alt": "Sherman Oaks built by Riverstone Homes",
+       "kicker": "Main-floor living, room below",
+       "title": "Sherman Oaks",
+       "facts": [
+        "4 bed",
+        "3 bath",
+        "Fireplace",
+        "Full unfinished basement"
+       ],
+       "text": "An open kitchen, breakfast nook and living room with a fireplace, plus a lower-level bedroom, bath and garage."
       }
      ],
      "note": "Pricing depends on your lot, slab or basement, your options and finishes, so every plan is call for pricing: 706-514-6637."
@@ -2365,6 +2379,199 @@
      "text": "Tell us where you'd like to build it and when. We'll walk through the plan, your lot and the options you want, and get you real pricing.",
      "topic": "The Willow plan",
      "placeholder": "Where would you build it, and how would you use the bonus room?"
+    }
+   ],
+   "cta_href": "#contact",
+   "cta_text": "Build this plan"
+  },
+  {
+   "path": "/plans/sherman-oaks.html",
+   "title": "Sherman Oaks Home Plan | 4 Bed, 3 Bath | Riverstone Homes",
+   "description": "The Sherman Oaks plan by Riverstone Homes: 4 bedrooms, 3 baths, an open kitchen, breakfast nook and living room with a fireplace, and a bedroom, bath and garage on the lower level. See photos and color floor plans.",
+   "og_image": "/images/plans/sherman-oaks/sherman-oaks-01.jpg",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "name": "The Sherman Oaks home plan",
+      "url": "https://goriverstone.com/plans/sherman-oaks.html",
+      "description": "The Sherman Oaks plan by Riverstone Homes: 4 bedrooms, 3 baths, an open kitchen, breakfast nook and living room with a fireplace, and a bedroom, bath and garage on the lower level. See photos and color floor plans.",
+      "primaryImageOfPage": "https://goriverstone.com/images/plans/sherman-oaks/sherman-oaks-01.jpg",
+      "publisher": {
+       "@type": "HomeAndConstructionBusiness",
+       "name": "Riverstone Homes",
+       "telephone": "+1-706-514-6637",
+       "url": "https://goriverstone.com/"
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://goriverstone.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Home plans",
+        "item": "https://goriverstone.com/home-plans.html"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sherman Oaks",
+        "item": "https://goriverstone.com/plans/sherman-oaks.html"
+       }
+      ]
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "type": "hero",
+     "image": "/images/plans/sherman-oaks/sherman-oaks-01.jpg",
+     "alt": "The Sherman Oaks plan built by Riverstone Homes",
+     "label": "Riverstone home plan",
+     "title": "Sherman Oaks",
+     "lede": "An open kitchen, breakfast nook and living room with a fireplace, three bedrooms on the main floor, and a fourth bedroom, bath and garage on the lower level.",
+     "buttons": [
+      {
+       "text": "Build this plan",
+       "href": "#contact"
+      },
+      {
+       "text": "See the floor plan",
+       "href": "#floor-plan"
+      }
+     ]
+    },
+    {
+     "type": "specs",
+     "items": [
+      [
+       "4",
+       "Bedrooms"
+      ],
+      [
+       "3",
+       "Baths"
+      ],
+      [
+       "Fireplace",
+       "Living room"
+      ],
+      [
+       "Garage",
+       "Lower level"
+      ],
+      [
+       "Full unfinished basement or slab",
+       "Foundation"
+      ]
+     ],
+     "note": "Pricing depends on your lot, options and finishes. Call for pricing: 706-514-6637."
+    },
+    {
+     "type": "two",
+     "label": "About the plan",
+     "title": "Why families love the Sherman Oaks",
+     "paras": [
+      "The Sherman Oaks keeps everyday living on one floor. The kitchen, breakfast nook and living room open to each other around a fireplace, so the whole family has room to spread out.",
+      "The primary bedroom has its own bath and walk-in closet, two more bedrooms share a hall bath, and the lower level adds a fourth bedroom with its own bath plus the garage."
+     ],
+     "image": "/images/plans/sherman-oaks/sherman-oaks-02.jpg",
+     "alt": "The Sherman Oaks by Riverstone Homes: back of the home with a deck",
+     "buttons": [
+      {
+       "text": "Build this plan",
+       "href": "#contact"
+      },
+      {
+       "text": "All home plans",
+       "href": "/home-plans.html"
+      }
+     ]
+    },
+    {
+     "type": "gallery",
+     "alt": true,
+     "id": "photos",
+     "label": "Photos",
+     "title": "Built by Riverstone",
+     "items": [
+      {
+       "src": "/images/plans/sherman-oaks/sherman-oaks-01.jpg",
+       "thumb": "/images/plans/sherman-oaks/sherman-oaks-01-sm.jpg",
+       "alt": "The Sherman Oaks by Riverstone Homes: front of the home",
+       "caption": "Front of the Sherman Oaks"
+      },
+      {
+       "src": "/images/plans/sherman-oaks/sherman-oaks-02.jpg",
+       "thumb": "/images/plans/sherman-oaks/sherman-oaks-02-sm.jpg",
+       "alt": "The Sherman Oaks by Riverstone Homes: back of the home with a deck",
+       "caption": "Back of the home with a deck"
+      }
+     ],
+     "note": "Photos show a home Riverstone has built on this plan. More photos of this plan are coming soon."
+    },
+    {
+     "type": "floortabs",
+     "id": "floor-plan",
+     "label": "Floor plan",
+     "title": "Inside the Sherman Oaks",
+     "text": "Tap a floor to switch views, and tap the plan to see it larger.",
+     "floors": [
+      {
+       "img": "/images/plans/sherman-oaks/sherman-oaks-floor-main.jpg",
+       "label": "Main floor",
+       "cap": "Sherman Oaks · Main floor",
+       "w": 2000,
+       "h": 1322,
+       "alt": "Sherman Oaks main floor color floor plan",
+       "note": ""
+      },
+      {
+       "img": "/images/plans/sherman-oaks/sherman-oaks-floor-basement.jpg",
+       "label": "Basement",
+       "cap": "Sherman Oaks · Basement",
+       "w": 2000,
+       "h": 1322,
+       "alt": "Sherman Oaks basement color floor plan",
+       "note": ""
+      },
+      {
+       "img": "/images/plans/sherman-oaks/sherman-oaks-floor-all.jpg",
+       "label": "All floors",
+       "cap": "Sherman Oaks · All floors",
+       "w": 1547,
+       "h": 1690,
+       "alt": "Sherman Oaks all floors color floor plan",
+       "note": ""
+      }
+     ],
+     "note": "Artist's rendering. Standard finishes shown; options and layouts can be customized. Call the builder for dimensions.",
+     "buttons": [
+      {
+       "text": "Build this plan",
+       "href": "#contact"
+      },
+      {
+       "text": "Call for pricing",
+       "href": "tel:+17065146637"
+      }
+     ]
+    },
+    {
+     "type": "contact",
+     "label": "Build this plan",
+     "title": "Love the Sherman Oaks?",
+     "text": "Tell us where you'd like to build it and when. We'll walk through the plan, your lot and the options you want, and get you real pricing.",
+     "topic": "The Sherman Oaks plan",
+     "placeholder": "Where would you build it, and when?"
     }
    ],
    "cta_href": "#contact",
