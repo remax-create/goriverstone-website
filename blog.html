@@ -173,6 +173,19 @@ figure.hero-ph figcaption { color: var(--ink-2); font-size: .85rem; padding-top:
 </div>
 
 <main id="view"><p class="wrap empty">Loading posts…</p></main>
+<section class="blog-vids" id="blog-vids" hidden><div class="wrap">
+  <div class="bv-head"><span class="label">New videos</span><a href="videos.html">See all videos →</a></div>
+  <div class="bv-row"></div>
+</div></section>
+<style>
+.blog-vids{padding:28px 0 8px}.bv-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bv-head a{font-weight:600}.bv-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:14px;overflow-x:auto;padding-bottom:6px}
+.bv{position:relative;border:0;padding:0;background:#000;border-radius:12px;overflow:hidden;aspect-ratio:9/16;cursor:pointer;text-align:left}
+.bv img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}.bv .play{position:absolute;inset:0;display:grid;place-items:center}
+.bv .play svg{width:44px;height:44px;fill:#fff;background:rgba(0,0,0,.45);border-radius:50%;padding:10px}
+.bvt{position:absolute;left:0;right:0;bottom:0;padding:10px;color:#fff;font-size:.85rem;font-weight:600;line-height:1.25;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.bvf{width:100%;aspect-ratio:9/16;border:0;border-radius:12px}
+</style>
 
 <section class="cta-band">
   <div class="wrap">
@@ -315,5 +328,6 @@ figure.hero-ph figcaption { color: var(--ink-2); font-size: .85rem; padding-top:
     .catch(() => { view.innerHTML = '<p class="wrap empty">The blog couldn\'t load right now. Please refresh the page, or call 706-514-6637.</p>'; });
 </script>
 <script src="/js/site.js" defer></script>
+<script src="/js/rr-videos.js" defer></script>
 </body>
 </html>
